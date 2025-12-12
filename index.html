@@ -1,0 +1,455 @@
+<!DOCTYPE html>
+<html>
+    <head>
+    <meta charset="UTF-8">
+    <meta name="Viewport" width="device-width" intital-scale 1.0">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css" integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <title>
+        Travel guide
+    </title>
+    <style>
+        body{
+            background-color: #F1F3E0;
+        }
+        .img1{
+            position:relative;
+            z-index: 5;
+            top:-40px;
+            left:90px;
+            height:150px;
+            width:150px;
+            border-radius:20px;
+            background-image:url(logo.png);
+            color: transparent;
+            background-clip: text;
+         }
+         .nav-item{
+            display: inline;
+         }
+         .nav-link{
+            position:relative;
+            left:600px;
+            top:-130px;
+            padding:10px;
+            text-decoration:none;
+            color:#CE7E5A;
+            border-radius: 10px;
+            font-size: 20px;
+            font-weight: 400px;
+         }
+         .nav-icons{
+            position:relative;
+             left:600px;
+             top:-130px;
+             font-size:25px;
+             border-radius:5px;
+             border: 1px solid #CE7E5A;
+             background-color: #CE7E5A;
+             padding:5px;
+             color:white;
+         }
+
+         video{
+            position:absolute;
+            top:100px;
+            height:800px;
+            width:1270px;
+        }
+        body::-webkit-scrollbar {
+        display: none;
+    }
+    header{
+        background-color: white;
+    }
+    .t1{
+        animation: t1 2s; 
+        border:1px solid #EDFFF0;
+        width:500px;
+        border-radius: 10px;
+        position: relative;
+        left:50px;
+        font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+        font-size: 30px;
+      }
+      .t2{
+        animation: t2 4s;
+        border:1px solid #EDFFF0;
+        width:400px;
+        border-radius:10px;
+        position: relative;
+        left:50px;
+        font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+        font-size: 30px;
+      }
+      .t3{
+        animation: t3 6s; 
+        top: -10px;
+        border:1px solid #EDFFF0;
+        width:380px;
+        border-radius: 10px;
+        position: relative;
+        left:50px;
+        font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+        font-size: 30px;
+        color:black;
+      }
+    @keyframes t1 {
+        0%{
+          opacity:0;
+          transform: translateX(-500px);
+        }
+        100%{
+          opacity:1;
+          transform: translateX(0);
+        }
+      }
+      @keyframes t2{
+        0%{
+          opacity: 0;
+          transform: translateX(-1800px);
+        }
+        100%{
+          opacity: 1;
+          transform: translateX(0);
+        }
+      }
+      @keyframes t3{
+        0%{
+          opacity: 0;
+          transform: translateX(-2500px);
+        }        
+        100%{
+          opacity: 1;
+          transform: translateX(0);
+        }
+      }
+      .jou{
+        position:absolute;
+        top:970px;
+        left:480px;
+        font-size:25px;
+        color:#CE7E5A;
+        box-shadow: #CE7E5A;
+      }
+      .tra
+      {
+        position:absolute;
+        top:1000px;
+        left:530px;
+        color:#CE7E5A;
+        box-shadow: #CE7E5A;
+      }
+      .book{
+        position: absolute;
+        top:750px;
+        left:100px;
+        border-radius:5px;
+        background-color: #ABE0F0;
+        padding:10px;
+        text-decoration: none;
+        color:#222222;
+        font-size: 18px;
+        font-weight: 800;
+      }
+      .con{
+        position: absolute;
+        top:750px;
+        left:250px;
+        border-radius: 5px;
+        background-color: #ABE0F0;
+        padding:10px;
+        text-decoration: none;
+        color:#222222;
+        font-size: 18px;
+        font-weight: 800;
+      }
+      .img2{
+        position: relative;
+        left:550px;
+        top:600px;
+        height:200px;
+    }
+    .img3{
+        position: absolute;
+        top:1100px;
+        height:400px;
+        width:500px;
+        border-radius: 10px;
+      }
+      .pac1{
+        position: absolute;
+        top:1180px;
+        left:550px;
+        border:1px solid black;
+        border-radius: 10px;
+        padding: 10px;
+        background-color: #B7B89F;
+        width:700px;
+      }
+      .img4{
+        position: absolute;
+        top:1570px;
+        height:400px;
+        width:400px;
+        left:870px;
+        border-radius: 10px;
+      }
+      .pac2{
+        position: absolute;
+        top:1630px;
+        left:20px;
+        border:1px solid black;
+        border-radius: 10px;
+        padding: 10px;
+        background-color: #B7B89F;
+        width:740px;
+      }
+      .pac3{
+        position: absolute;
+        top:2080px;
+        left:540px;
+        border:1px solid black;
+        border-radius: 10px;
+        padding: 10px;
+        background-color: #B7B89F;
+        width:700px;
+      }
+      .img6{
+        position:absolute;
+        top:2000px;
+        height:400px;
+        width:450px;
+        left:10px;
+        border-radius: 10px;
+      }
+      h3{
+        position: absolute;
+        left:600px;
+        top: 2500px;
+        color:#CE7E5A;
+      }
+      h4{
+        position:absolute ;
+        left:600px;
+        top:2500px;
+        color: #black;
+        font-size:33px;
+      }
+      .About{
+        position: absolute;
+        top:2700px;
+        left:600px;
+        width:650px;
+        height:300px;
+        text-align: justify;
+        border-radius: 10px;
+        padding: 10px;
+        font-size: 20px;
+        box-shadow: 2px 2px 5px 5px #B7B89F;
+        color: aliceblue;
+      }
+      .guide{
+        position:absolute;
+        top:2450px;
+        height:700px;
+        width:1270px;
+      }
+img {
+    opacity: 0;
+    transform: translateY(40px);
+    animation: fadeUp 1.2s ease-out forwards;
+    transition: transform 0.5s ease, filter 0.5s ease;
+}
+img:hover {
+    transform: scale(1.08);
+    filter: brightness(1.12);
+}
+@keyframes fadeUp {
+    0% { opacity: 0; transform: translateY(50px); }
+    100% { opacity: 1; transform: translateY(0); }
+}
+p {
+    opacity: 0;
+    transform: translateX(-60px);
+    animation: slideIn 1.4s ease-out forwards;
+    transition: color 0.3s ease, transform 0.3s ease;
+}
+p:hover {
+    color: #F1F3E0;
+    transform: translateX(5px);
+}
+@keyframes slideIn {
+    0% { opacity: 0; transform: translateX(-80px); }
+    100% { opacity: 1; transform: translateX(0); }
+}
+.img2 { animation-delay: 0.2s; }
+.img3 { animation-delay: 0.4s; }
+.img4 { animation-delay: 0.6s; }
+.img6 { animation-delay: 0.8s; }
+.guide { animation-delay: 1s; }
+* {
+    transition: all 0.3s ease-in-out;
+}
+img {
+    opacity: 0;
+    transform: scale(0.85);
+    animation: zoomIn 1.2s ease-out forwards;
+    transition: transform 0.6s ease, filter 0.4s ease;
+}
+img:hover {
+    transform: scale(1.08);
+    filter: brightness(1.1);
+}
+@keyframes zoomIn {
+    0% {
+        opacity: 0;
+        transform: scale(0.85);
+    }
+    100% {
+        opacity: 1;
+        transform: scale(1);
+    }
+}
+.img2 { animation-delay: 0.2s; }
+.img3 { animation-delay: 0.4s; }
+.img4 { animation-delay: 0.6s; }
+.img6 { animation-delay: 0.8s; }
+.guide { animation-delay: 1s; }
+
+body{
+  overflow-x: hidden;
+}
+footer{
+          position: relative;
+          top: 2400px;
+          left: 0;
+          width: 100%;
+          background: #FEFAE0;
+          color:#CE7E5A;
+          padding: 10px;
+          text-align: center;
+          font-size: 14px;
+          font-size:15px;
+        }
+        .items a{
+          color:#CE7E5A;
+          text-decoration: none;
+          padding:5px;
+          font-size: 15px;
+        }
+.nav-link:hover{
+            color:black;
+         }
+    </style>
+    </head>
+    <body>
+        <header>
+            <img src="logo.png" alt="travel logo" class="img1">
+        <nav>
+            <div>
+                <ul>
+                    <li class="nav-item"><a href="" class="nav-link">Home</a></li>
+                    <li class="nav-item"><a href="About.html" class="nav-link">About us</a></li>
+                    <li class="nav-item"><a href="testinomals.html" class="nav-link">Testimonials</a></li>
+                    <li class="nav-item"><a href="contact.html" class="nav-link">Contacts</a></li>
+                    <li class="nav-item"><a href="https://www.facebook.com/" class="nav-icons"><i class="fa-brands fa-square-facebook"></i></a></li>&nbsp;
+                    <li class="nav-item"><a href="https://www.instagram.com/" class="nav-icons"><i class="fa-brands fa-instagram"></i></a></li>&nbsp;
+                    <li class="nav-item"><a href="https://www.youtube.com/" class="nav-icons"><i class="fa-brands fa-youtube"></i></a></li>
+                </ul>
+            </div>
+        </nav>
+        </header>
+        <video autoplay muted>
+        <source src="movie1.mp4" type="video/mp4">
+        </video>
+        <br>
+        <img src="logo1.png" class="img2">
+        <div>
+        <h1 class="t1">Expert travel planning for seamless adventures.</h1>
+        <h2 class="t2">Your journey, our guidance.</h2> 
+        <h3 class="t3">Life’s short—book the trip!</h3>
+        </div>
+        <a href="testinomals.html" class="book">Book a Tour</a>
+        <a href="contact.html"class="con">Contact Us</a>
+        <br>
+        <br>
+        <div>
+            <h1 class="jou">Every journey begins with a guide.</h1>
+            <h2 class="tra">Travel far. Travel free.</h2>
+        </div>
+        <br>
+        <img src="travel1.png" alt="Tajmahal" class="img3">
+        <div class="container">
+            <p class="pac1">The Taj Mahal, a UNESCO World Heritage Site, is one of the world’s greatest architectural marvels. Built by Emperor Shah Jahan in memory of his beloved wife Mumtaz Mahal, it stands as a masterpiece of love, beauty, and Mughal craftsmanship.
+Let us guide you through this breathtaking wonder with comfort, convenience, and expert assistance.
+<br><br>
+<b>Our packages include:</font-color></b><br>
+One-Day Agra Taj Mahal Tour (From Delhi)<br>Taj Mahal + Mathura + Vrindavan Tour<br>Luxury 2-Day Taj Mahal Stay Package<br><br>
+<b>Price</b>:Starting from ₹2,999 per person
+<br><br>
+<a href="">Learn more</a></p>
+<img src="gokarana.png" alt="gokarana" class="img4">
+<p class="pac2">
+    Gokarna is Karnataka’s hidden paradise—famous for its untouched beaches, peaceful vibes, yoga retreats, and spiritual charm. From the breathtaking Om Beach to the scenic Kudle Beach and sacred temples, Gokarna offers the perfect mix of nature and culture.<br>
+<br>
+<b>Our packages include:</b><br>
+Gokarna 2-Day Beach Tour<br>
+Gokarna – Karwar – Murudeshwar Package (3 Days)
+<br>Luxury Gokarna Retreat (2 Days / 3 Nights)<br><br>
+<b>Price:</b>Starting from ₹4,999 per person
+<br><br>
+<a href="">Learn more</a></p>
+</p>
+<img src="manali1.png" alt="manali" class="img6">
+<p class="pac3">Manali is one of India’s most loved hill stations, known for its snow-capped mountains, pine forests, adventure sports, ancient temples, hot springs, and breathtaking landscapes. From Solang Valley to Rohtang Pass, Manali promises unforgettable memories for families, couples, and adventure lovers.
+    <br>
+<br>
+<b>Our packages include:</b><br>
+Manali 3 Days – 2 Nights Package<br>
+Manali – Solang – Atal Tunnel Tour (3 Days / 4 Nights)
+<br>Manali – Rohtang Pass Snow Tour (Seasonal)<br><br>
+<b>Price:</b>Starting from ₹6,999 per person
+<br><br>
+<a href="">Learn more</a></p>
+</p>
+</div>
+<div class="ab">
+  <img src="guide.png" alt="guide" class="guide">
+    <h3>
+        About us
+    </h3>
+    <h4>
+      About Journeys Uncharted
+    </h4>
+    <p class="About">
+      <b>For many years, we have been working to give our customers the most vivid emotions from their trips.</b><br>
+      <br>
+Cilantro travel agency is a travel expert providing 5-star small group & private tours in Europe and Asia. We know everything about classic and exotic destinations. Our experienced guides offer delightful programs that suit the tastes and expectations of each of our clients.
+<br>
+<br>
+In addition to the group tours we offer, you can also order an individual tour to any country. We will pick the most convenient flights and hotels and plan an individual route based on your preferences.
+<br>
+<br>
+<a href="About.html">Learn more</a>
+</p>
+</h6>
+</div>
+<footer>
+        <div class="lastclass">
+            <div class="contact">
+                <p><b>phone:</b>+91-7032001698</p>
+                <p><b>email:</b>eshvithareddy7123@gmail.com</p>
+            </div>
+            <div class="items">
+                <a href="index.html">Home</a>
+                <a href="about.html">About</a>
+                <a href="testinomals.html">Testimonials</a>
+                <a href="contactus.html">Contact Us</a>
+            </div>
+            <p> &copy:2024 Journeys Uncharted. All rights reserved.</p>
+        </div>
+    </footer> 
+</body>
+</html>
+    </body>
+</html>

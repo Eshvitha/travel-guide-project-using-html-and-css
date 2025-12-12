@@ -1,0 +1,385 @@
+<!DOCTYPE html>
+<html>
+    <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css" integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <title>About</title>
+    <style>
+        header{
+            background-color: white;
+        }
+        .ab{
+            position:relative;
+            top:-100px;
+            text-align: center;
+            padding:30px;
+            background-color: #CE7E5A;
+            color: aliceblue;
+        }
+        .img1{
+            position:relative;
+            z-index: 5;
+            top:-40px;
+            left:90px;
+            height:150px;
+            width:150px;
+            border-radius:20px;
+            background-image:url(logo.png);
+            color: transparent;
+            background-clip: text;
+         }
+         .nav-item{
+            display: inline;
+         }
+         .nav-link{
+            position:relative;
+            left:600px;
+            top:-130px;
+            padding:10px;
+            text-decoration:none;
+            color:#CE7E5A;
+            border-radius: 10px;
+            font-size: 20px;
+            font-weight: 400px;
+         }
+         .nav-link:hover{
+            color:black;
+         }
+         .nav-icons{
+            position:relative;
+             left:600px;
+             top:-130px;
+             font-size:25px;
+             border-radius:5px;
+             border: 1px solid #CE7E5A;
+             background-color: #CE7E5A;
+             padding:5px;
+             color:white;
+         }
+         .abo{
+            background-color: beige;
+            width:1250px;
+         }
+         .img2{
+            position:relative;
+            top:-120px;
+            height:500px;
+            width:600px;
+         }
+         .abo1{
+            position: absolute;
+            top:250px;
+            left: 650px;
+            font-size:25px;
+            color:#CE7E5A;
+
+         }
+         .line{
+            width:50px;
+            position: absolute;
+            top:300px;
+            left:650px;
+            border:2px solid #CE7E5A;
+            border-radius:10px;
+         }
+         .age{
+            position: relative;
+            top:-520px;
+            left:650px;
+            width:500px;
+            font-size:15px;
+            font-weight:600;
+
+         }
+         .ma{
+            position: relative;
+            top:-520px;
+            left:650px;
+            width:550px;
+            font-size:15px;
+            text-align: justify;
+         }
+         .abo3{
+            position:relative;
+            top:-330px;
+            left:450px;
+            font-size: 20px;
+            color: #CE7E5A;
+         }
+         .abo4{
+            position:relative;
+            top:-350px;
+            left:400px;
+            font-size: 40px;
+            color:#E1D0B3;
+         }
+         @media(max-width:900px) {
+
+    header{
+        flex-direction:column;
+        text-align:center;
+        gap:10px;
+    }
+
+    nav ul{
+        flex-wrap:wrap;
+        justify-content:center;
+    }
+
+}
+
+/* Mobiles */
+@media(max-width:600px) {
+
+    .img1{
+        height:90px;
+        width:90px;
+    }
+
+    nav ul{
+        flex-direction:column;
+        align-items:center;
+    }
+
+    .nav-link{
+        font-size:16px;
+    }
+
+    .abo1{ font-size:22px; }
+    .abo4{ font-size:30px; }
+    .p1{ font-size:16px; }
+
+    .team-wrapper{
+        flex-direction:column;
+        align-items:center;
+    }
+
+    video{
+        max-height:350px;
+    }
+}
+img {
+    opacity: 0;
+    transform: translateY(40px);
+    animation: fadeUp 1.2s ease-out forwards;
+}
+
+
+img.img1 { animation-delay: 0.2s; }
+img.img2 { animation-delay: 0.4s; }
+.gu1 img { animation-delay: 0.6s; }
+.gu2 img { animation-delay: 0.8s; }
+
+img:hover {
+    transform: scale(1.07);
+    transition: transform 0.4s ease, box-shadow 0.4s ease;
+    box-shadow: 0 10px 20px rgba(0,0,0,0.25);
+}
+
+@keyframes fadeUp {
+    0% {
+        opacity: 0;
+        transform: translateY(50px);
+    }
+    100% {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+         body {
+  overflow-x: hidden;
+}
+            .line1{
+            width:50px;
+            position: absolute;
+            top:880px;
+            left:600px;
+            border:2px solid #CE7E5A;
+            border-radius:10px;
+            }
+            .p1{
+                position:relative;
+                top:-350px;
+                left:350px;
+                font-family: 27px;
+                font-weight: 700;
+                color:black;
+            }
+            video{
+            position:absolute;
+            top:950px;
+            height:800px;
+            width:1270px;
+        }
+        .my{
+            position:absolute;
+            top:1800px;
+            left:500px;
+            color:#CE7E5A;
+            font-style: oblique;
+            font-weight: 700;
+
+        }
+        .gu1{
+            position:absolute;
+            top:1900px;
+            left:50px;
+            border:1px solid lightgray ;
+            box-shadow: 2px 2px 5px 5px lightgray;
+        }
+        .gu2{
+            position:absolute;
+            top:1900px;
+            left:470px;
+            border:1px solid lightgray ;
+            box-shadow: 2px 2px 5px 5px lightgray;
+        }
+        .gu3{
+            position:absolute;
+            top:1900px;
+            left:850px;
+            width:350px;
+            height:380px;
+            padding:10px;
+            border:1px solid lightgray ;
+            box-shadow: 2px 2px 5px 5px lightgray;
+            background-color:#FCB53B;
+        }
+        .gu5{
+            position: absolute;
+            top: 2360px;
+            left:100px;
+            color: #CE7E5A;
+        }
+        .gu6{
+            position:absolute;
+            top: 2360px;
+            left:480px;
+            color:#CE7E5A;
+        }
+        .gu7{
+            position:absolute;
+            top: 2360px;
+            left:870px;
+            color: #CE7E5A;
+        }
+.Cont{
+    position:absolute;
+    top:2500px;
+    color:black;
+    background-color:#FFE797;
+    width:1270px;
+    font-size:20px;
+    height:300px;
+    left:0px;
+    border-radius:10px;
+}
+.byn{
+    position: absolute;
+    top:2750px;
+    text-decoration: none;
+    color:white;
+    background-color: #CE7E5A;
+    width:100px;
+    padding: 10px;
+    border-radius: 10px;
+}
+.det{
+    position: absolute;
+    top:2550px;
+    width:300px;
+    left:900px;
+    padding: 10px;
+    box-shadow: 2px  2px 5px 5px lightyellow;
+    border-radius: 10px;
+    font-size: 15px;
+    font-weight: 300s;
+    text-align: center;
+}
+
+
+    </style>
+    </head>
+    <body>
+        <header>
+            <img src="logo.png" alt="travel logo" class="img1">
+        <nav>
+            <div>
+                <ul>
+                    <li class="nav-item"><a href="index.html" class="nav-link">Home</a></li>
+                    <li class="nav-item"><a href="About.html" class="nav-link">About us</a></li>
+                    <li class="nav-item"><a href="testinomals.html" class="nav-link">Testimonials</a></li>
+                    <li class="nav-item"><a href="contact.html" class="nav-link">Contacts</a></li>
+                    <li class="nav-item"><a href="https://www.facebook.com/" class="nav-icons"><i class="fa-brands fa-square-facebook"></i></a></li>&nbsp;
+                    <li class="nav-item"><a href="https://www.instagram.com/" class="nav-icons"><i class="fa-brands fa-instagram"></i></a></li>&nbsp;
+                    <li class="nav-item"><a href="https://www.youtube.com/" class="nav-icons"><i class="fa-brands fa-youtube"></i></a></li>
+                </ul>
+            </div>
+        </nav>
+    </header>
+    <div class="abo">
+            <h1 class="ab"> ABOUT US</h1>
+            <img src="guide1.png" alt="guide1" class="img2">
+            <h3 class="abo1">About Journey's Uncharted</h3>
+            <hr class="line">
+            <p class="age">Journeys agency has passed a long way since its early beginnings in 2020. The company was founded by two ordinary guys passionate about tourism and lifetime adventures.</p>
+            <p class="ma" >At the moment, the company serves more than 15,000 travelers across Europe and Asia each year. We serve clients worldwide.
+<br><br>
+Our professional team has been lucky to travel to a number of amazing countries across all continents and can proudly boast many years of practical expertise in the travel industry. They are committed to excellence in providing clients with high-quality travel and the best possible traveling experience at reasonable prices. Due to the time spent abroad, they clearly understand all the demands of a modern traveler. Our specialists are always friendly and pay individual attention to each client. Expert guides will happily share with you all of their favourite spots.
+            </p>
+            <h3 class="abo3">Journey's Uncharted travel agency</h3>
+            <h1 class="abo4">Our Mission and Vision</h1>
+            <hr class="line1">
+            <p class="p1" >Our goal is to help people see as many amazing places on our planet as possible!<br>&nbsp; &nbsp; &nbsp; &nbsp;  We believe that every trip makes us better and more educated.</p>
+             <video autoplay muted>
+             <source src="movie.mp4" type="video/mp4">
+    </div>
+    <div>
+        <h1 class="my">MEET OUR TEAM</h1>
+    </div>
+    <div class="gu1">
+       
+            <img src="person1.png" alt="guide" height="300px" width="300px">
+            <h2> Dheesha</h2>
+            <p>Tour Agent,6 years of experience</p>
+    </div>
+    <div class="gu2">
+    <img src="person2.png" alt="guide" height="300px" width="300px">
+    <h2>Aarit</h2>
+    <p>Senior tour agent,10 years of experience</p>
+    </div>
+    <div class="gu3">
+        <h2>About our team</h2>
+        <br>
+        <p>Each of our travel agents has extensive work experience.</p><br>
+        <p>We make sure that our clients enjoy every day in a tour. Our guides have all the necessary certificates.</p>
+        <ul>
+            <li>Only professional guides;</li>
+            <li>Group and individual programs;</li>
+            <li>Help with tickets and hotels;</li>
+            <li>Help with tickets and hotels;</li>
+        </ul>
+    </div>
+    <h2 class="gu5">Expert Guides</h2>
+    <h2 class="gu6">Reliable and <br> trusted Agency</h2>
+    <h2 class="gu7">Affordable Price</h2>
+    <div class="Cont">
+        <h1>Contact Us</h1>
+        <p >Feel free to contact us if you have any questions related to our tours, <br>custom packages, or special offers.</p>
+    <p>We offer both group and individual tours. If you have a special request, we'll be happy to discuss it with you.<br> Feel free to contact us to book your next adventure to the city of your dreams!</p>
+    </div>
+    <a href=" " class="byn">Book your tour </a>
+    <div class="det">
+        <h3>Hours<Br>
+        Monday - Saturday: 11 AM - 9 PM
+            Sunday: 11 AM - 7 PM</h3>
+            <h3>Instagram:
+            eshvitha_reddy</h3>
+            <h3>Contact:
+                7032001698,<br>eshvithareddy7123@gmail.com</h3>
+
+    </div>
+    </body>
+    </html>

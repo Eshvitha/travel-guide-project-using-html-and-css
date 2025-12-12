@@ -1,0 +1,337 @@
+<!DOCTYPE html>
+<html>
+    <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css" integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <title>Testimonials</title>
+    <style>
+        header{
+            background-color: white;
+        }
+        body{
+    background-image: url(back.jpg);
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: center;
+    overflow-x: hidden;
+    height:2000px;
+}
+
+        .ab{
+            position:relative;
+            top:-100px;
+            text-align: center;
+            padding:30px;
+            background-color: #CE7E5A;
+            color: aliceblue;
+        }
+        .img1{
+            position:relative;
+            z-index: 5;
+            top:-40px;
+            left:90px;
+            height:150px;
+            width:150px;
+            border-radius:20px;
+            background-image:url(logo.png);
+            color: transparent;
+            background-clip: text;
+         }
+         .nav-item{
+            display: inline;
+         }
+         .nav-link{
+            position:relative;
+            left:630px;
+            top:-130px;
+            padding:10px;
+            text-decoration:none;
+            color:#CE7E5A;
+            border-radius: 10px;
+            font-size: 20px;
+            font-weight: 400px;
+         }
+         .nav-icons{
+            position:relative;
+             left:630px;
+             top:-130px;
+             font-size:25px;
+             border-radius:5px;
+             border: 1px solid #CE7E5A;
+             background-color: #CE7E5A;
+             padding:5px;
+             color:white;
+         }
+         .test1{
+            position: absolute;
+            top: 120px;
+            padding:60px;
+            background-color: #CE7E5A;
+            width:1150px;
+         }
+         .te1{
+            position:absolute;
+            top:10px;
+            left: 550px;
+            color:white;
+         }
+         .te2{
+            position: absolute;
+            top:40px;
+            left:450px;
+            font-size:40px;
+            color:white;
+         }
+         .te3{
+            position: absolute;
+            top:250px;
+            left:70px;
+            font-size:25px;
+         }
+         .client1{
+            position: absolute;
+            height:500px;
+            width:500px;
+            top:350px;
+            left:10px;
+            border-radius: 100px;
+         }
+         .client2{
+            position:absolute;
+            top:500px;
+            left:600px;
+            width:600px;
+            border:1px solid black;
+            border-radius:20px;
+            padding:10px;
+            background-color: #C5C7BC;
+            box-shadow: 2px 2px 5px 5px#CBCBCB;
+         }
+         .client3{
+            position: absolute;
+            height:500px;
+            width:500px;
+            top:900px;
+            left:750px;
+            border-radius: 100px;
+         }
+body{
+    overflow-x: hidden;
+}
+.client4{
+            position:absolute;
+            top:1100px;
+            left:30px;
+            width:600px;
+            border:1px solid black;
+            border-radius:20px;
+            padding:10px;
+            background-color: #C5C7BC;
+            box-shadow: 2px 2px 5px 5px#CBCBCB;
+}
+.client5{
+            position: absolute;
+            height:500px;
+            width:500px;
+            top:1450px;
+            left:10px;
+            border-radius: 100px;
+         }
+         .client6{
+            position:absolute;
+            top:1600px;
+            left:600px;
+            width:600px;
+            border:1px solid black;
+            border-radius:20px;
+            padding:10px;
+            background-color: #C5C7BC;
+            box-shadow: 2px 2px 5px 5px#CBCBCB;
+            filter: grayscale(10%);
+}
+{
+    transform:scale(1.5 );
+}
+.main1{
+    background-color: #FFE797;
+}
+.Cont{
+    position:absolute;
+    top:2000px;
+    color:black;
+    background-color:#FFE797;
+    width:1270px;
+    font-size:20px;
+    height:300px;
+    left:0px;
+    border-radius:10px;
+}
+.byn{
+    position: absolute;
+    top:2250px;
+    text-decoration: none;
+    color:white;
+    background-color: #CE7E5A;
+    width:100px;
+    padding: 10px;
+    border-radius: 10px;
+}
+.det{
+    position: absolute;
+    top:2050px;
+    width:300px;
+    left:900px;
+    padding: 10px;
+    box-shadow: 2px  2px 5px 5px lightyellow;
+    border-radius: 10px;
+    font-size: 15px;
+    font-weight: 300s;
+    text-align: center;
+    background-color: white;
+
+}
+@keyframes fadeIn {
+    0% { opacity: 0; }
+    100% { opacity: 1; }
+}
+
+@keyframes fadeInUp {
+    0% { opacity: 0; transform: translateY(40px); }
+    100% { opacity: 1; transform: translateY(0); }
+}
+
+@keyframes fadeInLeft {
+    0% { opacity: 0; transform: translateX(-60px); }
+    100% { opacity: 1; transform: translateX(0); }
+}
+
+@keyframes fadeInRight {
+    0% { opacity: 0; transform: translateX(60px); }
+    100% { opacity: 1; transform: translateX(0); }
+}
+
+.client2, .client4, .client6 {
+    transition: transform 0.5s ease, box-shadow 0.5s ease;
+}
+
+.client2:hover, .client4:hover, .client6:hover {
+    transform: scale(1.05);
+    box-shadow: 4px 4px 15px rgba(0,0,0,0.3);
+}
+.te1 {
+    animation: fadeInDown 1.5s ease-in-out;
+}
+
+.te2 {
+    animation: fadeInUp 1.8s ease-in-out;
+}
+
+.Cont {
+    animation: fadeInUp 2s ease-in-out;
+}
+
+.det {
+    animation: fadeInRight 1.8s ease-in-out;
+}
+
+@keyframes fadeInDown {
+    0% { opacity: 0; transform: translateY(-40px); }
+    100% { opacity: 1; transform: translateY(0); }
+}
+.client1, .client3, .client5 {
+    opacity: 0;
+    transform: translateY(40px);
+    animation: fadeUp 1.3s ease-in-out forwards;
+}
+.client1 { animation-delay: 0.3s; }
+.client3 { animation-delay: 0.6s; }
+.client5 { animation-delay: 0.9s; }
+
+
+.client1:hover, .client3:hover, .client5:hover {
+    transform: scale(1.05);
+    transition: transform 0.4s ease, box-shadow 0.4s ease;
+    box-shadow: 0 10px 25px rgba(0,0,0,0.3);
+    animation-duration:10s;
+    animation-iteration-count: infinite;
+}
+@keyframes fadeUp {
+    0% {
+        opacity: 0;
+        transform: translateY(50px);
+    }
+    100% {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+.nav-link:hover{
+            color:black;
+         }
+
+         </style>
+    </head>
+        <header>
+            <img src="logo.png" alt="travel logo" class="img1">
+        <nav>
+            <div>
+                <ul>
+                    <li class="nav-item"><a href="index.html" class="nav-link">Home</a></li>
+                    <li class="nav-item"><a href="About.html" class="nav-link">About us</a></li>
+                    <li class="nav-item"><a href="testinomals.html" class="nav-link">Testimonials</a></li>
+                    <li class="nav-item"><a href="contact.html" class="nav-link">Contacts</a></li>
+                    <li class="nav-item"><a href="https://www.facebook.com/" class="nav-icons"><i class="fa-brands fa-square-facebook"></i></a></li>&nbsp;
+                    <li class="nav-item"><a href="https://www.instagram.com/" class="nav-icons"><i class="fa-brands fa-instagram"></i></a></li>&nbsp;
+                    <li class="nav-item"><a href="https://www.youtube.com/" class="nav-icons"><i class="fa-brands fa-youtube"></i></a></li>
+                </ul>
+            </div>
+        </nav>
+    </header>
+    <body>
+        <div class="test1">
+         <h1 class="te1">Testimonials</h1>
+        <h1 class="te2">Words with Graditude</h1>
+        </div>
+        <p class="te3">We are grateful to all our clients who choose us year after year and go on our group and individual tours!</p>
+        <div class="main">
+            <section class="main1" >
+            <img src="women.jpg" alt="client" class="client1">
+            <p class="client2" ><b>Ananya</b><br>
+                My trip was wonderfully planned from start to finish.
+The team handled everything smoothly and professionally.
+All bookings were confirmed without any issues.
+I truly enjoyed a stress-free vacation!
+<br> <br> 10 August 2024</p>
+<img src="men.jpg" alt="client" class="client3">
+<p class="client4" ><b>James</b><br>
+                Excellent service and friendly staff.
+They understood my requirements perfectly.
+The itinerary was well organized and enjoyable.
+Highly recommend this travel agency!
+<br> <br> 1 July 2024</p>
+<img src="women1.jpg" alt="client" class="client5">
+<p class="client6" ><b>Advitha and Gang</b><br>
+                Great experience overall with the agency.
+Affordable packages with comfortable stays.
+Their support team was always available to help.
+Would definitely travel with them again.
+<br> <br> 13 July 2025</p>
+</section>
+ <div class="Cont">
+        <h1>Contact Us</h1>
+        <p >Feel free to contact us if you have any questions related to our tours, <br>custom packages, or special offers.</p>
+    <p>We offer both group and individual tours. If you have a special request, we'll be happy to discuss it with you.<br> Feel free to contact us to book your next adventure to the city of your dreams!</p>
+    </div>
+    <a href=" " class="byn">Book your tour </a>
+    <div class="det">
+        <h3>Hours<Br>
+        Monday - Saturday: 11 AM - 9 PM
+            Sunday: 11 AM - 7 PM</h3>
+            <h3>Instagram:
+            eshvitha_reddy</h3>
+            <h3>Contact:
+                7032001698,<br>eshvithareddy7123@gmail.com</h3>
+    </div>
+        </div></body>
+</html>
